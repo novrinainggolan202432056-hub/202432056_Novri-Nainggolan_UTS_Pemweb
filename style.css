@@ -1,0 +1,278 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Playfair+Display:wght@500;700&display=swap');
+
+:root{
+  --bg1:#744f93;
+  --bg2:#d384f5;
+  --bg3:#983389;
+  --accent:#ffb6c1;
+  --soft:#ffd6e7;
+  --glass: rgba(255,255,255,0.08);
+}
+
+*{
+  box-sizing:border-box;
+  scroll-behavior:smooth;
+}
+
+body{
+  margin:0;
+  font-family:Poppins, sans-serif;
+  background: linear-gradient(135deg,var(--bg1),var(--bg2),var(--bg3));
+  color:rgb(0, 0, 0);
+}
+
+/* NAVBAR */
+nav{
+  display:flex;
+  justify-content:space-between;
+  padding:20px 50px;
+  backdrop-filter: blur(10px);
+  background:var(--glass);
+}
+nav a{
+  color:white;
+  text-decoration:none;
+  margin:0 15px;
+}
+nav a:hover{
+  color:var(--accent);
+}
+
+/* HERO */
+.hero{
+  text-align:center;
+  padding:100px 20px;
+}
+
+/* GLASS EFFECT */
+.glass{
+  background:var(--glass);
+  padding:30px;
+  border-radius:20px;
+  backdrop-filter:blur(12px);
+}
+
+/* CARD */
+.card{
+  background:var(--glass);
+  margin:20px;
+  padding:25px;
+  border-radius:20px;
+  backdrop-filter:blur(10px);
+  transition:.4s;
+  cursor:pointer;
+}
+.card:hover{
+  transform:translateY(-12px) scale(1.05);
+  box-shadow:0 0 30px var(--soft);
+}
+
+/* TABLE */
+.table{
+  width:80%;
+  margin:auto;
+  border-collapse:collapse;
+  background:var(--glass);
+}
+.table th,
+.table td{
+  border:1px solid rgba(255,255,255,0.2);
+  padding:12px;
+}
+
+/* FORM */
+input,textarea{
+  width:80%;
+  padding:12px;
+  margin:10px;
+  border:none;
+  border-radius:12px;
+  background:rgba(255,255,255,0.1);
+  color:white;
+}
+
+/* BUTTON */
+button{
+  padding:12px 25px;
+  border:none;
+  border-radius:25px;
+  background:linear-gradient(45deg,#ffb6c1,#ff6f91);
+  color:white;
+  cursor:pointer;
+  transition:.3s;
+}
+button:hover{
+  transform:scale(1.1);
+  box-shadow:0 0 20px #ffb6c1;
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:30px;
+  margin-top:50px;
+  background:rgba(0,0,0,0.3);
+}
+
+/* SCROLL REVEAL */
+.reveal{
+  opacity:0;
+  transform:translateY(40px);
+  transition:1s;
+}
+.reveal.active{
+  opacity:1;
+  transform:none;
+}
+
+/* CURSOR */
+.cursor{
+  width:18px;
+  height:18px;
+  border-radius:50%;
+  background:rgba(255,182,193,0.6);
+  position:fixed;
+  pointer-events:none;
+  transform:translate(-50%,-50%);
+}
+
+/* SPARKLE */
+.sparkle{
+  position:fixed;
+  width:6px;
+  height:6px;
+  background:white;
+  border-radius:50%;
+  opacity:0.8;
+  pointer-events:none;
+  animation:fade 1s linear;
+}
+@keyframes fade{
+  to{opacity:0; transform:translateY(-20px)}
+}
+
+/* PROFILE IMAGE */
+.profile-img{
+  width:180px;
+  height:180px;
+  object-fit:cover;
+  border-radius:50%;
+  margin-top:10px;
+  box-shadow:0 0 25px rgba(255,182,193,0.7);
+  border:3px solid rgba(255,255,255,0.2);
+}
+
+.media-title{
+  text-align:center;
+  font-size:16px;
+  color:var(--soft);
+  margin-top:20px;
+  font-weight:500;
+  letter-spacing:1px;
+}
+
+/* VIDEO STYLE */
+.video-style{
+  width:250px;
+  border-radius:15px;
+  margin-top:15px;
+  box-shadow:0 0 20px rgba(255,182,193,0.3);
+}
+
+/* CENTER MEDIA */
+.hero img,
+.hero audio,
+.hero video{
+  display:block;
+  margin:15px auto;
+}
+
+/* GALLERY FOTO */
+.gallery{
+  display:flex;
+  justify-content:center;
+  gap:15px;
+  flex-wrap:wrap;
+  margin-top:20px;
+}
+
+.gallery img{
+  width:120px;
+  height:120px;
+  object-fit:cover;
+  border-radius:15px;
+  transition:0.3s;
+  box-shadow:0 0 15px rgba(255,182,193,0.3);
+}
+
+.gallery img:hover{
+  transform:scale(1.1);
+  box-shadow:0 0 25px rgba(255,182,193,0.6);
+}
+
+/* CONTACT INFO BOX */
+.contact-info{
+  background:rgba(255,255,255,0.05);
+  padding:15px 25px;
+  border-radius:15px;
+  width:fit-content;
+  margin:auto;
+  box-shadow:0 0 15px rgba(255,182,193,0.2);
+}
+
+/* TEXT CONTACT */
+.contact-info p{
+  margin:8px 0;
+  font-size:14px;
+  color:var(--soft);
+}
+
+/* ICON STYLE */
+.contact-info i{
+  margin-right:10px;
+  color:var(--accent);
+}
+
+/* LINK STYLE */
+.contact-info a{
+  color:var(--soft);
+  text-decoration:none;
+}
+
+.contact-info a:hover{
+  color:var(--accent);
+}
+
+/* GALLERY CONTAINER */
+.gallery{
+  display:flex;
+  justify-content:center;
+  gap:15px;
+  flex-wrap:wrap;
+  margin-top:25px;
+}
+
+/* IMAGE STYLE */
+.gallery img{
+  width:130px;
+  height:130px;
+  object-fit:cover;
+  border-radius:15px;
+  transition:0.3s ease;
+  box-shadow:0 0 15px rgba(255,182,193,0.3);
+  cursor:pointer;
+}
+
+/* HOVER EFFECT */
+.gallery img:hover{
+  transform:scale(1.1);
+  box-shadow:0 0 25px rgba(255,182,193,0.6);
+}
+
+/* OPTIONAL: BIAR TEKS NYA LEBIH RAPI */
+.hero p{
+  line-height:1.6;
+}
+.gallery img:hover{
+  transform:scale(1.15) rotate(2deg);
+}

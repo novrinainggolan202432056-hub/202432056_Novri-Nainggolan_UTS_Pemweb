@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Home</title>
+<link rel="stylesheet" href="style.css">
+<script>
+// cursor glow
+document.addEventListener('mousemove', e => {
+  const c = document.querySelector('.cursor');
+  c.style.top = e.clientY+'px';
+  c.style.left = e.clientX+'px';
+
+  // sparkle
+  const s = document.createElement('div');
+  s.className='sparkle';
+  s.style.top=e.clientY+'px';
+  s.style.left=e.clientX+'px';
+  document.body.appendChild(s);
+  setTimeout(()=>s.remove(),1000);
+});
+
+// scroll reveal
+window.addEventListener('scroll',()=>{
+  document.querySelectorAll('.reveal').forEach(el=>{
+    if(el.getBoundingClientRect().top < window.innerHeight-50){
+      el.classList.add('active');
+    }
+  })
+});
+</script>
+</head>
+<body>
+<div class="cursor"></div>
+
+<nav>
+<div><b>Novri</b></div>
+<div>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="news.html">News</a>
+<a href="contact.html">Contact</a>
+</div>
+</nav>
+
+<section class="hero">
+<div class="glass reveal">
+<h1>Hi, I'm Novri Gebyrella Nainggolan</h1>
+<p>you can call me gebyy or nov!!</p>
+<p>Aesthetic Creator | Music Lover | Dreamer ✨</p>
+
+<img src="profile.jpeg" alt="profile" class="profile-img">
+
+<p class="media-title">🎧 My Fav Song Now</p>
+<audio controls autoplay loop>
+  <source src="lagu.mp3" type="audio/mpeg">
+</audio>
+
+<p class="media-title">👑 My Fav Disney Princess</p>
+<iframe class="video-style"
+width="300" height="200"
+src="https://www.youtube.com/embed/eLMh-sC3GmI?rel=0&modestbranding=1"
+frameborder="0"
+allowfullscreen>
+</iframe>
+
+<footer>© 2026 Novri Gebyrella ✨</footer>
+</body>
+</html>
